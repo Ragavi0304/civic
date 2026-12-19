@@ -2,7 +2,7 @@
 
 **Your Voice. Your Community. Our Responsibility.**
 
-🌐 **Live demo:** <https://YOUR-USERNAME.github.io/YOUR-REPO/>
+🌐 **Live demo:** https://ragavi0304.github.io/civic/
 
 CivicConnect is a transparent public complaint and accountability platform for students, residents and local communities, aligned with **UN Sustainable Development Goal 16: Peace, Justice and Strong Institutions**. Citizens file a complaint, receive a Tracking ID, and follow a timestamped public audit trail until the responsible department uploads verified proof of resolution.
 
